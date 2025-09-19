@@ -14,7 +14,6 @@ Clone the project
 ```bash
   git clone https://github.com/guptakashish1/E-Commerce-website
 ```
-
 Install dependencies
 
 ```bash
